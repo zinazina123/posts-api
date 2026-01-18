@@ -1,0 +1,22 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "author": "John Doe",
+      "avatar": "https://i.pravatar.cc/150?img=3",
+      "title": "First Post",
+      "content": "This is the content of the first post.",
+      "createdAt": "2026-01-18T10:00:00Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "name": "Ali",
+      "email": "ali@test.com",
+      "body": "Great post!",
+      "createdAt": "2026-01-18T12:00:00Z"
+    }
+  ]
+}
